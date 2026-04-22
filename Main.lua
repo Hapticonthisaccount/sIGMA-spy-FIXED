@@ -14,7 +14,7 @@
 	@author depso (depthso) - Original Creator
 	@original_repo https://github.com/depthso (deleted)
 	@reupload_by Dexz00
-	@repo https://github.com/Dexz00/Sigma-Spy
+	@repo https://github.com/Hapticonthisaccount/sIGMA-spy-FIXED
 	@license MIT
 	@description v12.0.1 - Reupload with bug fixes (original repo was deleted)
     
